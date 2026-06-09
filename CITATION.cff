@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated DH-GAT paper."
+title: "DH-GAT: Dynamic Hidden Graph Attention Network for Subject-Independent EEG Emotion Recognition"
+authors:
+  - family-names: Barai
+    given-names: Yogeshkumar
+    orcid: "https://orcid.org/0009-0005-1817-6877"
+  - family-names: Shaw
+    given-names: Rabi
+    orcid: "https://orcid.org/0000-0003-4396-331X"
+year: 2026
+repository-code: "https://github.com/ybarai/DH-GAT"
+license: MIT

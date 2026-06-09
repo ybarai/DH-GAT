@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Do not commit datasets, generated caches, or checkpoints.
+data/
+cache/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Runtime outputs; keep only small reported summary files intentionally.
+results/seed1s_dhgat_final/
+!results/seed1s_reported_result.csv

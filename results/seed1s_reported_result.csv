@@ -1,0 +1,2 @@
+setting,protocol,seeds,accuracy_mean_percent,accuracy_std_percent,macro_f1_mean,macro_f1_std,trainable_parameters
+SEED 1s DE movingAve,strict LOSO,"123;456;789",90.42,0.18,0.9036,0.0019,270083
